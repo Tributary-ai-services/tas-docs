@@ -1,0 +1,10 @@
+Rank,Score,Distance,Document,Content Preview
+"1","0.0220","0.9780","08301a28-e863-4368-b7d1-a19087f26999","1. Complex architecture decisions (Documented $300K failure) — Microservices bound- aries, system de"
+"2","0.0129","0.9871","08301a28-e863-4368-b7d1-a19087f26999",". . . . . . . . . . . . . . . . . . . . . 14 1.9 What’s Next . . . . . . . . . . . . . . . . . . . ."
+"3","0.0122","0.9878","08301a28-e863-4368-b7d1-a19087f26999","For a team of 10 developers at $120K average salary: - Annual salary cost: $1.2M - Claude Code cost:"
+"4","0.0096","0.9904","08301a28-e863-4368-b7d1-a19087f26999","Contents 1 Chapter 1: What Claude Code Is (and Isn’t) 1 1.1 Introduction . . . . . . . . . . . . . ."
+"5","0.0080","0.9920","08301a28-e863-4368-b7d1-a19087f26999","Truth #4: Platform Issues Can Block Your Work Beyond code quality, Claude Code itself has platform r"
+"6","0.0019","0.9981","08301a28-e863-4368-b7d1-a19087f26999","than 10 boxes, wait. Adopting Claude Code without readiness leads to tech debt and security issues."
+"7","0.0013","0.9987","08301a28-e863-4368-b7d1-a19087f26999","1.8 Key Takeaway: Setting the Right Expectations from Day One 1.8.1 The Honest Summary Claude Code i"
+"8","0.0005","0.9995","08301a28-e863-4368-b7d1-a19087f26999","Test quality issues (78% happy-path only) — While Claude generates tests quickly, research shows: • "
+"9","0.0003","0.9997","08301a28-e863-4368-b7d1-a19087f26999","Are developers actually more productive? - � Technical debt accumulation — Is code maintainable?"
